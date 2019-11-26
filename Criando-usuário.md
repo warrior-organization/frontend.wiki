@@ -1,5 +1,3 @@
-# Criando usuário
-
 Para criar um usuário é necessário acessar o sistema e em seguida clicar no link [Inscreva-se](http://localhost:3000/conta/novo).
 
 ![Página de login, onde direciona para a página de novo usuário](https://lh4.googleusercontent.com/LLjFUN-I_XBxWE0L6-408sXQc92_ssBJRNMmd3Nw7mPSUUF4IFd_wCCVfoBMlUO5YNBPxT5WscKdXVOtNO7R=w1366-h656-rw)
