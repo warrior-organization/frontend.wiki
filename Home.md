@@ -1,5 +1,3 @@
-# Warrior - Wiki
+# Bem vindo ao Warrior!
 
-## Bem vindo!
-
-### O foco deste wiki é poder ajudar você a utilizar a ferramenta da melhor maneira possível!
+O foco deste wiki é poder ajudar você a utilizar a ferramenta da melhor maneira possível!
