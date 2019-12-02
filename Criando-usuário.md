@@ -1,4 +1,4 @@
-Para criar um usuário é necessário acessar o sistema e em seguida clicar no link [Inscreva-se](http://localhost:3000/conta/novo).
+Para criar um usuário é necessário acessar o sistema e em seguida clicar no link Inscreva-se.
 
 ![Página de login, onde direciona para a página de novo usuário](https://drive.google.com/uc?id=1Vt1mykKZY8BOax0yk5RBPSooSBBdTIyc)
 
