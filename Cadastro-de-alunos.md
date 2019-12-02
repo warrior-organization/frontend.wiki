@@ -4,13 +4,13 @@ O cadastro de alunos possui uma lista com todos os alunos registrados:
 
 Para filtrar basta clicar em "Filtrar", dessa maneira é possível filtrar por nome e CPF.
 
-![Página com a lista de alunos](https://lh3.googleusercontent.com/IDOd3YPbEdTOqudaffHx3GIe3TDlZ3aLQtTv5s5Hc5R4NcZau0QnkrXbZlHIHVuW1NnzqtoGpRhBOxoefsMq=w811-h656-rw)
+![Página com a lista de alunos](https://drive.google.com/uc?id=1f1OQ8YorcrwSTr__AGvi_f_F_fRUs62D)
 
 ## Criando/Alterando um novo aluno
 
 Para criar um aluno basta clicar no botão "Novo+". Para alterar basta clicar sobre o registro.
 
-![Inserindo e alterando alunos](https://lh6.googleusercontent.com/oQgclgOsOMHT7Ze8rzxvveypmHbT8KL4Lx0UbCNm9FFVv80wZF0E1U2o12PGV4k-gNsTHnTd1XfbOZ7Gp7Px=w811-h656-rw)
+![Inserindo e alterando alunos](https://drive.google.com/uc?id=1rZO7nunCbT0RJOGwxEfWB2bJzukqymF4)
 
 As abas são dividas da seguinte maneira:
 
@@ -24,4 +24,4 @@ As abas são dividas da seguinte maneira:
 
 Para remover basta ir até a aba "Administrativo" e clicar em "DELETAR ESTE REGISTRO":
 
-![Deletando registro](https://lh5.googleusercontent.com/3BaZ40H7NfjPJXo9mWWuWxQja7LC99o3xPXjamQ-1bKjbZZTu6OL1SSq43VQR8ajh7JZAiIWgJ957bvsAyLr=w811-h656-rw)
+![Deletando registro](https://drive.google.com/uc?id=1n7Zf9Ty5B5Xiz7ZXfIL9YWGqpml9HXRd)
