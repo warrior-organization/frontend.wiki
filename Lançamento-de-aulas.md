@@ -10,7 +10,7 @@ Para filtrar basta clicar em "Filtrar", dessa maneira é possível filtrar pelo 
 
 Para criar uma aula basta clicar no botão "Novo+". Para alterar basta clicar sobre o registro.
 
-![Inserindo e alterando aulas](https://drive.google.com/open?id=1PHBqDwWy6akNtLx5bakOh_6uzwjot_6N)
+![Inserindo e alterando aulas](https://drive.google.com/uc?id=1PHBqDwWy6akNtLx5bakOh_6uzwjot_6N)
 
 As abas são dividas da seguinte maneira:
 
@@ -22,4 +22,4 @@ As abas são dividas da seguinte maneira:
 
 Para remover basta ir até a aba "Administrativo" e clicar em "DELETAR ESTE REGISTRO":
 
-![Deletando registro](https://drive.google.com/open?id=1mLjVkMIAHIGPoGiE_YOnEDn7TdtxNEE4)
+![Deletando registro](https://drive.google.com/uc?id=1mLjVkMIAHIGPoGiE_YOnEDn7TdtxNEE4)
