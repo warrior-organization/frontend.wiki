@@ -4,13 +4,13 @@ O lançamento de aulas possui uma lista com todas as aulas registradas:
 
 Para filtrar basta clicar em "Filtrar", dessa maneira é possível filtrar pelo nome da turma.
 
-![Página com a lista de aulas](https://lh3.googleusercontent.com/xCy3Jt8ePq9EAmJJ95UN3x9J41xIoTZW9ENcOVyqv_Mz5ZtQnRmsECTIZB4pkbHae0grWSa1pBRuGCCErr5t=w811-h656-rw)
+![Página com a lista de aulas](https://drive.google.com/uc?id=1Q2qnb2p4rRT-txrjLbwP84ZxnWa6R4Qb)
 
 ## Criando/Alterando uma nova aula
 
 Para criar uma aula basta clicar no botão "Novo+". Para alterar basta clicar sobre o registro.
 
-![Inserindo e alterando aulas](https://lh3.googleusercontent.com/dPbTwWv0o931nphlyFt5g1D04B_m0iyopQ31yD35tPC9R45i_v5_LC9k_apT84DbpHso2HKzVQXYmKJh8wUP=w811-h656-rw)
+![Inserindo e alterando aulas](https://drive.google.com/open?id=1PHBqDwWy6akNtLx5bakOh_6uzwjot_6N)
 
 As abas são dividas da seguinte maneira:
 
@@ -22,4 +22,4 @@ As abas são dividas da seguinte maneira:
 
 Para remover basta ir até a aba "Administrativo" e clicar em "DELETAR ESTE REGISTRO":
 
-![Deletando registro](https://lh6.googleusercontent.com/jtsbCJJ_m7Inu5IqEXccWnz42jWGMZ3XaZseU1Tg2NNrRc740SQmkjXqapcGrFaOxPo41lBJ_ZYQQvZqVC0k=w811-h656-rw)
+![Deletando registro](https://drive.google.com/open?id=1mLjVkMIAHIGPoGiE_YOnEDn7TdtxNEE4)
